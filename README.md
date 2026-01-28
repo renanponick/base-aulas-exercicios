@@ -1,4 +1,6 @@
-## 🧠 **#JovemProgramador – Exercícios para Iniciantes**
+## 🧠 **Lista de Exercícios para Iniciantes**
+
+> Dica: Não foque no certo ou errado, foque em praticar os conceitos apresentado em cada uma das etapas. Teste e reteste hipóteses sem medo de errar ou pressa de chegar ao resultado correto. O que importa nos exercícios é a jornada e não a resposta certa.
 
 ---
 
