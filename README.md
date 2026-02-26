@@ -1,202 +1,203 @@
-## 🧠 **Lista de Exercícios para Iniciantes**
+## 🧠 **Lista de Ejercicios para Principiantes**
 
-> Dica: Não foque no certo ou errado, foque em praticar os conceitos apresentado em cada uma das etapas. Teste e reteste hipóteses sem medo de errar ou pressa de chegar ao resultado correto. O que importa nos exercícios é a jornada e não a resposta certa.
-
----
-
-### ✅ **Introdução**
-
-**0.** Crie um programa simples que mostre a frase **"Hello World!"** na tela. Esse é o primeiro passo de qualquer programador.
+> Consejo: No te enfoques en lo correcto o incorrecto, enfócate en practicar los conceptos presentados en cada una de las etapas. Prueba y vuelve a probar hipótesis sin miedo a equivocarte ni con prisa por llegar al resultado correcto. Lo que importa en los ejercicios es el proceso y no la respuesta correcta.
 
 ---
 
-### 🧱 **Estruturação**
+### ✅ **Introducción**
 
-**1.** Peça ao usuário dois números com casas decimais (números reais), some os dois e mostre o resultado.
-
-**2.** Peça o valor que a pessoa ganha por hora e a quantidade de horas trabalhadas no mês. Mostre quanto ela vai receber no final do mês.
-
-**3.** Peça o peso de 5 pessoas e calcule a média desses pesos. Mostre o resultado.
-
-**4.** Peça uma temperatura em graus Celsius e converta para Fahrenheit usando a fórmula:
-   **F = (9 \* C + 160) / 5**
-
-**5.** Peça uma distância em milhas e converta para quilômetros.
-   (Dica: 1 milha = 1.60934 km)
-
-**6.** Peça a duração de um evento em segundos. Mostre esse tempo em horas, minutos e segundos.
-
-**7.** Peça uma distância em quilômetros e converta para metros e centímetros.
-
-**8.** Peça um número inteiro e mostre a tabuada dele (do 0 até o 10).
+**0.** Crea un programa simple que muestre la frase **"Hello World!"** en pantalla. Este es el primer paso de cualquier programador.
 
 ---
 
-### 🚀 **Desafios Iniciais**
+### 🧱 **Estructuración**
 
-**Desafio 0.** Peça a idade de uma pessoa em anos e mostre a mesma idade em meses e em dias.
-   (Dica: Considere que 1 ano tem 12 meses e 365 dias)
+**1.** Pide al usuario dos números con decimales (números reales), súmalos y muestra el resultado.
 
-**Desafio 1.** Peça dois valores (A e B), mostre os valores originais, troque os conteúdos das variáveis e mostre os valores após a troca.
+**2.** Pide el valor que la persona gana por hora y la cantidad de horas trabajadas en el mes. Muestra cuánto recibirá al final del mes.
 
-**Desafio 2.** Peça dois números inteiros e mostre qual deles é o maior.
+**3.** Pide el peso de 5 personas y calcula el promedio de esos pesos. Muestra el resultado.
 
----
+**4.** Pide una temperatura en grados Celsius y conviértela a Fahrenheit usando la fórmula:
+**F = (9 * C + 160) / 5**
 
-### 🔀 **Estrutura de Condição (Decisões)**
+**5.** Pide una distancia en millas y conviértela a kilómetros.
+(Pista: 1 milla = 1.60934 km)
 
-**9.** Peça três notas de um aluno, calcule a média e informe:
+**6.** Pide la duración de un evento en segundos. Muestra ese tiempo en horas, minutos y segundos.
 
-* "Aprovado" se a média for maior ou igual a 7
-* "Recuperação" se for maior ou igual a 5 e menor que 7
-* "Reprovado" se for menor que 5
+**7.** Pide una distancia en kilómetros y conviértela a metros y centímetros.
 
-**10.** Peça o sexo da pessoa (H para homem, M para mulher) e a altura.
-Use as fórmulas para calcular o peso ideal:
-
-* Homens: (72.7 × altura) - 58
-* Mulheres: (62.1 × altura) - 44.7
-
-**11.** Peça dois números e uma operação matemática (+, -, \*, /). Calcule e mostre o resultado da operação escolhida.
-
-**12.** Peça um número e informe se ele é **positivo** ou **negativo**.
-
-**13.** Peça um número inteiro e diga se ele é **par** ou **ímpar**.
-   (Dica: se o número dividido por 2 tiver resto 0, é par)
-
-**15.** Peça dois números e diga qual é o **maior**.
-
-**16.** Peça três valores e verifique se eles podem formar um **triângulo**.
-   Se sim, peça a base e a altura e calcule a **área** do triângulo.
-   Se não puderem formar um triângulo, mostre os valores lidos.
-
-**17.** Peça o CPF (como número), o número de dependentes e a renda mensal da pessoa. Calcule o valor do imposto de renda com base:
-
-* Desconto de 5% do salário mínimo por dependente
-* Alíquotas:
-
-  * Até 2 SM → isento
-  * Até 3 SM → 5%
-  * Até 5 SM → 10%
-  * Até 7 SM → 15%
-  * Acima de 7 SM → 20%
-
-**Desafio 3.** Peça três números e diga qual é o **menor**.
-
-**Desafio 4.** Peça um ano e diga se ele é um **ano bissexto**.
+**8.** Pide un número entero y muestra su tabla de multiplicar (del 0 al 10).
 
 ---
 
-### 🧮 **Para treinar sua matemática**
+### 🚀 **Desafíos Iniciales**
 
-**17.** Peça três notas e calcule a **média ponderada**, usando os pesos 2, 3 e 5.
+**Desafío 0.** Pide la edad de una persona en años y muestra la misma edad en meses y en días.
+(Pista: Considera que 1 año tiene 12 meses y 365 días)
 
-**18.** Peça o **custo de fábrica** de um carro. Calcule o valor final ao consumidor, considerando:
+**Desafío 1.** Pide dos valores (A y B), muestra los valores originales, intercambia el contenido de las variables y muestra los valores después del intercambio.
 
-* 28% de lucro para o distribuidor
-* 45% de impostos
+**Desafío 2.** Pide dos números enteros y muestra cuál de ellos es mayor.
 
-**19.** Peça o valor de um **capital inicial**, a **taxa de juros** (em formato decimal, como 0.05) e o **tempo em dias**. Mostre:
+---
+
+### 🔀 **Estructura de Condición (Decisiones)**
+
+**9.** Pide tres notas de un alumno, calcula el promedio e informa:
+
+* "Aprobado" si el promedio es mayor o igual a 7
+* "Recuperación" si es mayor o igual a 5 y menor que 7
+* "Reprobado" si es menor que 5
+
+**10.** Pide el sexo de la persona (H para hombre, M para mujer) y la altura.
+Usa las fórmulas para calcular el peso ideal:
+
+* Hombres: (72.7 × altura) - 58
+* Mujeres: (62.1 × altura) - 44.7
+
+**11.** Pide dos números y una operación matemática (+, -, *, /). Calcula y muestra el resultado de la operación elegida.
+
+**12.** Pide un número e indica si es **positivo** o **negativo**.
+
+**13.** Pide un número entero y di si es **par** o **impar**.
+(Pista: si el número dividido entre 2 tiene residuo 0, es par)
+
+**15.** Pide dos números y di cuál es el **mayor**.
+
+**16.** Pide tres valores y verifica si pueden formar un **triángulo**.
+Si pueden, pide la base y la altura y calcula el **área** del triángulo.
+Si no pueden formar un triángulo, muestra los valores leídos.
+
+**17.** Pide el CPF (como número), el número de dependientes y el ingreso mensual de la persona. Calcula el impuesto sobre la renta con base en:
+
+* Descuento del 5% del salario mínimo por dependiente
+* Tasas:
+
+  * Hasta 2 SM → exento
+  * Hasta 3 SM → 5%
+  * Hasta 5 SM → 10%
+  * Hasta 7 SM → 15%
+  * Más de 7 SM → 20%
+
+**Desafío 3.** Pide tres números y di cuál es el **menor**.
+
+**Desafío 4.** Pide un año y di si es un **año bisiesto**.
+
+---
+
+### 🧮 **Para entrenar tu matemática**
+
+**17.** Pide tres notas y calcula el **promedio ponderado**, usando los pesos 2, 3 y 5.
+
+**18.** Pide el **costo de fábrica** de un automóvil. Calcula el valor final al consumidor, considerando:
+
+* 28% de ganancia para el distribuidor
+* 45% de impuestos
+
+**19.** Pide el valor de un **capital inicial**, la **tasa de interés** (en formato decimal, como 0.05) y el **tiempo en días**. Muestra:
 
 * Capital
-* Juros
-* Montante (capital + juros)
+* Intereses
+* Monto (capital + intereses)
 
-**20.** Peça os seguintes dados:
+**20.** Pide los siguientes datos:
 
-* Percentual do IPI
-* Código, valor e quantidade de duas peças
-  Calcule o valor total a ser pago com o IPI.
+* Porcentaje del IPI
+* Código, valor y cantidad de dos piezas
+
+  Calcula el valor total a pagar con el IPI.
   Fórmula:
-    **Total = (valor1 × quant1 + valor2 × quant2) × (1 + IPI / 100)**
+  **Total = (valor1 × cant1 + valor2 × cant2) × (1 + IPI / 100)**
 
-**21.** Faça 8 perguntas sobre um crime (veja lista abaixo).
-Com base nas respostas positivas, classifique a pessoa como:
+**21.** Haz 8 preguntas sobre un crimen (ver lista abajo).
+Con base en las respuestas afirmativas, clasifica a la persona como:
 
-* 4 respostas “sim” → Suspeito
-* 5 a 7 respostas “sim” → Possível criminoso
-* 8 respostas “sim” → Assassino
-* Menos de 4 respostas “sim” → Inocente
+* 4 respuestas “sí” → Sospechoso
+* 5 a 7 respuestas “sí” → Posible criminal
+* 8 respuestas “sí” → Asesino
+* Menos de 4 respuestas “sí” → Inocente
 
-Perguntas:
+Preguntas:
 
 ```
-1. Trocou mensagens com a vítima?
-2. Esteve no local do crime?
-3. Mora perto da vítima?
-4. Devia dinheiro para a vítima?
-5. Trabalha ou já trabalhou com a vítima?
-6. Tinha relacionamento amoroso com a vítima?
-7. Ficou feliz com o que aconteceu?
-8. Possui arma de fogo?
+1. ¿Intercambió mensajes con la víctima?
+2. ¿Estuvo en el lugar del crimen?
+3. ¿Vive cerca de la víctima?
+4. ¿Le debía dinero a la víctima?
+5. ¿Trabaja o trabajó con la víctima?
+6. ¿Tenía una relación amorosa con la víctima?
+7. ¿Se alegró por lo que ocurrió?
+8. ¿Posee arma de fuego?
 ```
 
-**22.** Peça a **velocidade permitida** na via e a **velocidade que o motorista estava**. Calcule a multa:
+**22.** Pide la **velocidad permitida** en la vía y la **velocidad a la que conducía el conductor**. Calcula la multa:
 
-* Até 20% acima → R\$ 102,00
-* Mais de 20% acima → R\$ 500,00
+* Hasta 20% por encima → R$ 102,00
+* Más de 20% por encima → R$ 500,00
 
 ---
 
-### 🔁 **Repetição (Laços)**
+### 🔁 **Repetición (Bucles)**
 
-**23.** Enquanto o usuário digitar o número **1**, continue mostrando a palavra "Batata".
+**23.** Mientras el usuario escriba el número **1**, continúa mostrando la palabra "Batata".
 
-**24.** Peça um número e mostre a **tabuada** dele (de 0 a 10).
+**24.** Pide un número y muestra su **tabla de multiplicar** (del 0 al 10).
 
-**25.** Peça quantas pessoas serão cadastradas. Depois, peça a altura de cada uma e calcule a **média das alturas**.
+**25.** Pide cuántas personas serán registradas. Luego, pide la altura de cada una y calcula el **promedio de las alturas**.
 
-**26.** Peça o peso de 5 pessoas e calcule a **média dos pesos**.
+**26.** Pide el peso de 5 personas y calcula el **promedio de los pesos**.
 
-**27.** Simule um elevador. Cada pessoa que entra informa seu peso. Quando o peso total atingir 180 kg, o elevador informa que atingiu o **peso máximo**.
+**27.** Simula un ascensor. Cada persona que entra informa su peso. Cuando el peso total alcance 180 kg, el ascensor informa que alcanzó el **peso máximo**.
 
-**28.** Peça 10 números e diga quantos deles são **negativos**.
+**28.** Pide 10 números y di cuántos de ellos son **negativos**.
 
-**Desafio 5.** Adapte o exercício anterior para também mostrar:
+**Desafío 5.** Adapta el ejercicio anterior para también mostrar:
 
-* Quantos números são **positivos**
-* Quantos são **pares**
-* Quantos são **múltiplos de 7**
+* Cuántos números son **positivos**
+* Cuántos son **pares**
+* Cuántos son **múltiplos de 7**
 
-**Desafio 6.** Peça a quantidade de termos da sequência de Fibonacci e imprima até esse termo.
+**Desafío 6.** Pide la cantidad de términos de la secuencia de Fibonacci e imprime hasta ese término.
 
-**Desafio 7.** Imprima a sequência de Fibonacci até o **10º termo**.
+**Desafío 7.** Imprime la secuencia de Fibonacci hasta el **10.º término**.
 
 ---
 
-### 🔢 **Arrays (Listas de dados)**
+### 🔢 **Arrays (Listas de datos)**
 
-**29.** Preencha uma lista (array) com 15 números **aleatórios**.
+**29.** Llena una lista (array) con 15 números **aleatorios**.
 
-**30.** Preencha um array com 5 números aleatórios, obedecendo aos intervalos:
+**30.** Llena un array con 5 números aleatorios, respetando los intervalos:
 
-* 1º número entre 1 e 8
-* 2º número entre 9 e 16
-* 3º número entre 17 e 22
-* 4º número entre 23 e 28
-* 5º número entre 24 e 29
+* 1.º número entre 1 y 8
+* 2.º número entre 9 y 16
+* 3.º número entre 17 y 22
+* 4.º número entre 23 y 28
+* 5.º número entre 24 y 29
 
-**Desafio 8.** Leia uma lista de notas de alunos. Mostre:
+**Desafío 8.** Lee una lista de notas de alumnos. Muestra:
 
-* Maior nota
-* Menor nota
-* Média das notas
-* Números de chamada dos alunos com maior e menor nota (posição no array)
+* Nota más alta
+* Nota más baja
+* Promedio de las notas
+* Números de lista de los alumnos con mayor y menor nota (posición en el array)
 
 ---
 
 ### 🧭 **Switch Case**
 
-**31.** Peça um número de 1 a 3 e mostre o tipo de combustível correspondente:
-1 → Álcool
+**31.** Pide un número del 1 al 3 y muestra el tipo de combustible correspondiente:
+1 → Alcohol
 2 → Gasolina
-3 → Diesel
+3 → Diésel
 
-**32.** Peça um número de 1 a 7 e mostre o dia da semana correspondente.
-1 → Domingo, 2 → Segunda, etc.
+**32.** Pide un número del 1 al 7 y muestra el día de la semana correspondiente.
+1 → Domingo, 2 → Lunes, etc.
 
-**33.** Peça um número de 1 a 12 e mostre o nome do mês.
+**33.** Pide un número del 1 al 12 y muestra el nombre del mes.
 
-**34.** Peça uma letra e informe se ela é **vogal** ou **consoante**.
+**34.** Pide una letra e indica si es **vocal** o **consonante**.
 
-**35.** Peça um número de 1 a 5 e mostre o nome de uma fruta correspondente.
+**35.** Pide un número del 1 al 5 y muestra el nombre de una fruta correspondiente.
